@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/lyon-web-solutions/static/css/main.5dfbc71b.css",
+    "main.js": "/lyon-web-solutions/static/js/main.f85c23bd.js",
+    "static/js/453.d1f61a9a.chunk.js": "/lyon-web-solutions/static/js/453.d1f61a9a.chunk.js",
+    "index.html": "/lyon-web-solutions/index.html",
+    "main.5dfbc71b.css.map": "/lyon-web-solutions/static/css/main.5dfbc71b.css.map",
+    "main.f85c23bd.js.map": "/lyon-web-solutions/static/js/main.f85c23bd.js.map",
+    "453.d1f61a9a.chunk.js.map": "/lyon-web-solutions/static/js/453.d1f61a9a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5dfbc71b.css",
+    "static/js/main.f85c23bd.js"
+  ]
+}
